@@ -1,0 +1,9 @@
+-- RUN THESE TO CHECK IF TABLES WERE CREATED SUCCESSFULLY OR NOT --
+
+SELECT * FROM users;
+SELECT * FROM movie_genres;
+SELECT * FROM movies;
+SELECT * FROM genres;
+SELECT * FROM reviews;
+SELECT * FROM watchlist;
+SELECT * FROM ratings;

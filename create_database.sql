@@ -1,0 +1,5 @@
+/* YOU CAN USE ANY NAME FOR THE DATABASE, ITS UPTO YOU */
+
+CREATE DATABASE movie_ratings_db;    /* [CREATES NEW DATABASE] */  
+
+USE movie_ratings_db;      /* [USES THAT DATABASE AS THE WORKING ONE] */
